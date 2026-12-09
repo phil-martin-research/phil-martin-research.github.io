@@ -5,16 +5,23 @@ title: Papers
 
 For an up-to-date publication list please see my [Google scholar profile](https://scholar.google.co.uk/citations?user=4M1G6yUAAAAJ&hl=en)
 
+### Key publications
+**Martin, P. A.**, Amirmohammedi, F., Barreto, C., Berger, I., Bissessur, P., Christie, A. P., Donoso, I., Furlan, V., Grainger, M. J., Hartup, J., Keith, A. M., Ki, T. L. T., Littlewood, N. A., Luke, S. H., Matos, C., Moser, V., Mukherjee, N., Martínez de Birgara, E., Moreno Martín, Á., … Oliver, K. (2026). Factors influencing the use of scientific evidence in conservation practice and policy: Insights from a systematic map. Journal of Applied Ecology, 63(9). https://doi.org/10.1111/1365-2664.70565
+
+Chaves, R. B., Meli, P., Hua, F., Cruz-Alonso, V., Brancalion, P. H. S., Downey, H., Lemma, Y. S., Wauchope, H. S., Kwarteng, D. A., Riach, A. C., Rys, F., Reverberi-Tambosi, L., & **Martin, P. A.** (2026). Ten rules for using evidence to guide ecosystem restoration. The Journal of Applied Ecology, 63(9), e70520. https://doi.org/10.1111/1365-2664.70520
+
+Hua, F., Bruijnzeel, L. A., Meli, P., **Martin, P. A.**, Zhang, J., Nakagawa, S., Miao, X., Wang, W., McEvoy, C., Peña-Arancibia, J. L., Brancalion, P. H. S., Smith, P., Edwards, D. P., & Balmford, A. (2022). The biodiversity and ecosystem service contributions and trade-offs of forest restoration approaches. Science (New York, N.Y.), 376(6595), 839–844. https://doi.org/10.1126/science.abl4649
+
+**Martin, P.A.**, Newton, A. C., Pfeifer, M., Khoo, M., & Bullock, J. M. (2015). Impacts of tropical selective logging on carbon storage and tree species richness: A meta-analysis. Forest Ecology and Management, 356, 224–233. https://doi.org/10.1016/j.foreco.2015.07.010
+
+**Martin, P. A.**, Newton, A. C., & Bullock, J. M. (2013). Carbon pools recover more quickly than plant biodiversity in tropical secondary forests. Proceedings. Biological Sciences, 280(1773), 20132236. https://doi.org/10.1098/rspb.2013.2236
+
+
 ### Preprints
-
-**Martin, P.A.**, Amirmohammedi, F., Barreto, C., Berger, I., Bissessur, P., Christie, A. P., Donoso, I., Furlan, V., Grainger, M., Hartup, J., Keith, A. M., Ki, T. L. T., Luke, S. H., de Birgara, E. M., Matos, C., Moreno-Martin, A., Moser, V., Ollard, I., Oswald, A. M., … Oliver, K. (2026, February 2). Factors influencing the use of scientific evidence in conservation practice and policy: insights from a systematic map. EcoEvoRxiv. https://ecoevorxiv.org/repository/view/11644/ (in review at Journal of Applied Ecology)
-
 
 **Martin, P.A.**, Pérez-Izquierdo, L., Biryol, C., Brasseur, S., Li, Q., Aviles, I. L., Luyssaert, S., Geunet, B., Manzoni, S., Menival, C., Petritan, C., Spake, R., Santonja, M., & Yuste, J. C. (2025). A systematic map of forest disturbance impacts on soil and litter fauna: knowledge gaps and a roadmap for future research. In EcoEvoRxiv. https://ecoevorxiv.org/repository/view/9295/ (in review at Biological Reviews)
 
 Moreaux, C., **Martin, P. A.**, Hereş, A., & Curiel Yuste, J. (2022). Effects of forestry practices on the conservation of soil and forest ecosystem health and functioning: an umbrella review protocol. OSF preprint, doi: 10.31219/osf.io/3w7mg
-
-**Martin, P.A.**, Izquierdo, L.P., Luyssaert, S., Guenet, B., Manzoni, S., Spake, R., Santonja, M. & Curiel Yuste, J. (2021) Effects of natural disturbances on soil fauna in forests: a systematic map protocol, OSF preprint doi: 10.17605/OSF.IO/YQU4W
 
 ### Accepted journal articles
 
